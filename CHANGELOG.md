@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.9.0](https://github.com/iamcxa/delegated-engineering/compare/v0.8.0...v0.9.0) (2026-12-14)
+
+
+### Features
+
+* **blueprint:** add card commands that record work in Progress ([#319](https://github.com/iamcxa/delegated-engineering/issues/319)) ([d2af5c1](https://github.com/iamcxa/delegated-engineering/commit/d2af5c11033b12d8681ca65b296b42d3806dcbcd))
+* de fleet status reads the fleet with the stopped verdict the tick uses ([#299](https://github.com/iamcxa/delegated-engineering/issues/299)) ([25b023b](https://github.com/iamcxa/delegated-engineering/commit/25b023b20c2fa79e81619aa27124ac20f46f159e))
+* **design:** check a product's ia index against its boards ([#284](https://github.com/iamcxa/delegated-engineering/issues/284)) ([9d731c4](https://github.com/iamcxa/delegated-engineering/commit/9d731c4a6c39750c6ad8778c62dfc398ce245ab5))
+* **eval:** check harbor case on the host ([#323](https://github.com/iamcxa/delegated-engineering/issues/323)) ([bf40c7b](https://github.com/iamcxa/delegated-engineering/commit/bf40c7b16218e3497fa498f8eda4722243354edd))
+* **flow:** add on-limit rethink to check direction after two rounds ([#312](https://github.com/iamcxa/delegated-engineering/issues/312)) ([8e177cf](https://github.com/iamcxa/delegated-engineering/commit/8e177cf55453d6f4846848d16893337869d67581))
+* **flow:** tell a stage worker its results and where each goes ([#313](https://github.com/iamcxa/delegated-engineering/issues/313)) ([386dc16](https://github.com/iamcxa/delegated-engineering/commit/386dc1635e31b2cb7dba4079cd1e523612a03408))
+* **hooks:** print PROTOCOL.md after a compaction on Claude Code ([#295](https://github.com/iamcxa/delegated-engineering/issues/295)) ([6591ecd](https://github.com/iamcxa/delegated-engineering/commit/6591ecd55277d478f9c7fa1fdfad114ce6be6db6))
+* **paseo-plugin:** draw the workflow editor as a canvas with one save ([#301](https://github.com/iamcxa/delegated-engineering/issues/301)) ([cfceec4](https://github.com/iamcxa/delegated-engineering/commit/cfceec430a97a108eb8eb2c83a772f9f795a3caa))
+* **paseo-plugin:** fleet tabs show what de fleet status prints ([#307](https://github.com/iamcxa/delegated-engineering/issues/307)) ([482a514](https://github.com/iamcxa/delegated-engineering/commit/482a5141db9d5deacc052a5608ce0bb67e1328cd))
+* **watcher:** dispatch ledger reads Paseo task and stage labels first ([#321](https://github.com/iamcxa/delegated-engineering/issues/321)) ([051f3ed](https://github.com/iamcxa/delegated-engineering/commit/051f3edc0b6eb588a94acafb9b5ea54ce9bd9c96))
+
+
+### Bug Fixes
+
+* **flow:** match review fields to the page, drop the loop clause rule ([#305](https://github.com/iamcxa/delegated-engineering/issues/305)) ([0059bfc](https://github.com/iamcxa/delegated-engineering/commit/0059bfca84a11b17782e176b73facc34e6abb585))
+
 ## [0.8.0](https://github.com/iamcxa/delegated-engineering/compare/v0.7.0...v0.8.0) (2026-12-13)
 
 
